@@ -1,0 +1,114 @@
+solid CATIA STL
+  facet normal  1.000000e+000  0.000000e+000  0.000000e+000
+    outer loop
+      vertex  7.000000e+000  1.314110e+001  1.756674e+001
+      vertex  7.000000e+000  6.314110e+001  1.756674e+001
+      vertex  7.000000e+000  1.314110e+001  2.656674e+001
+    endloop
+  endfacet
+  facet normal  1.000000e+000  0.000000e+000  0.000000e+000
+    outer loop
+      vertex  7.000000e+000  1.314110e+001  2.656674e+001
+      vertex  7.000000e+000  6.314110e+001  1.756674e+001
+      vertex  7.000000e+000  6.314110e+001  1.956674e+001
+    endloop
+  endfacet
+  facet normal  1.000000e+000  0.000000e+000  0.000000e+000
+    outer loop
+      vertex  7.000000e+000  1.314110e+001  2.656674e+001
+      vertex  7.000000e+000  6.314110e+001  1.956674e+001
+      vertex  7.000000e+000  2.514110e+001  2.656674e+001
+    endloop
+  endfacet
+  facet normal -1.000000e+000  0.000000e+000  0.000000e+000
+    outer loop
+      vertex  0.000000e+000  2.514110e+001  2.656674e+001
+      vertex  0.000000e+000  6.314110e+001  1.956674e+001
+      vertex  0.000000e+000  1.314110e+001  2.656674e+001
+    endloop
+  endfacet
+  facet normal -1.000000e+000  0.000000e+000  0.000000e+000
+    outer loop
+      vertex  0.000000e+000  1.314110e+001  2.656674e+001
+      vertex  0.000000e+000  6.314110e+001  1.956674e+001
+      vertex  0.000000e+000  6.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal -1.000000e+000  0.000000e+000  0.000000e+000
+    outer loop
+      vertex  0.000000e+000  1.314110e+001  2.656674e+001
+      vertex  0.000000e+000  6.314110e+001  1.756674e+001
+      vertex  0.000000e+000  1.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal  -0.000000e+000  0.000000e+000  1.000000e+000
+    outer loop
+      vertex  7.000000e+000  2.514110e+001  2.656674e+001
+      vertex  0.000000e+000  2.514110e+001  2.656674e+001
+      vertex  7.000000e+000  1.314110e+001  2.656674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  0.000000e+000  1.000000e+000
+    outer loop
+      vertex  7.000000e+000  1.314110e+001  2.656674e+001
+      vertex  0.000000e+000  2.514110e+001  2.656674e+001
+      vertex  0.000000e+000  1.314110e+001  2.656674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  1.811624e-001  9.834532e-001
+    outer loop
+      vertex  7.000000e+000  2.514110e+001  2.656674e+001
+      vertex  7.000000e+000  6.314110e+001  1.956674e+001
+      vertex  0.000000e+000  2.514110e+001  2.656674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  1.811624e-001  9.834532e-001
+    outer loop
+      vertex  0.000000e+000  2.514110e+001  2.656674e+001
+      vertex  7.000000e+000  6.314110e+001  1.956674e+001
+      vertex  0.000000e+000  6.314110e+001  1.956674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  1.000000e+000  0.000000e+000
+    outer loop
+      vertex  0.000000e+000  6.314110e+001  1.956674e+001
+      vertex  7.000000e+000  6.314110e+001  1.956674e+001
+      vertex  0.000000e+000  6.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  1.000000e+000  0.000000e+000
+    outer loop
+      vertex  0.000000e+000  6.314110e+001  1.756674e+001
+      vertex  7.000000e+000  6.314110e+001  1.956674e+001
+      vertex  7.000000e+000  6.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  0.000000e+000 -1.000000e+000
+    outer loop
+      vertex  7.000000e+000  6.314110e+001  1.756674e+001
+      vertex  7.000000e+000  1.314110e+001  1.756674e+001
+      vertex  0.000000e+000  6.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000  0.000000e+000 -1.000000e+000
+    outer loop
+      vertex  0.000000e+000  6.314110e+001  1.756674e+001
+      vertex  7.000000e+000  1.314110e+001  1.756674e+001
+      vertex  0.000000e+000  1.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000 -1.000000e+000  0.000000e+000
+    outer loop
+      vertex  7.000000e+000  1.314110e+001  2.656674e+001
+      vertex  0.000000e+000  1.314110e+001  2.656674e+001
+      vertex  7.000000e+000  1.314110e+001  1.756674e+001
+    endloop
+  endfacet
+  facet normal  0.000000e+000 -1.000000e+000  0.000000e+000
+    outer loop
+      vertex  7.000000e+000  1.314110e+001  1.756674e+001
+      vertex  0.000000e+000  1.314110e+001  2.656674e+001
+      vertex  0.000000e+000  1.314110e+001  1.756674e+001
+    endloop
+  endfacet
+endsolid CATIA STL
